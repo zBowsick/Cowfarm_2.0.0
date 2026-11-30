@@ -1,6 +1,7 @@
 {
   "version": 2,
-  "buildCommand": "cd COWAFRM_2.0/frontend && npm install && npm run build",
+  "installCommand": "cd COWAFRM_2.0/frontend && npm install",
+  "buildCommand": "cd COWAFRM_2.0/frontend && npm run build",
   "outputDirectory": "COWAFRM_2.0/frontend/dist",
   "framework": "vite",
   "rewrites": [
@@ -21,8 +22,5 @@
     "api/index.py": {
       "maxDuration": 30
     }
-  },
-  "env": {
-    "ALLOWED_ORIGINS": "@allowed_origins"
   }
 }
