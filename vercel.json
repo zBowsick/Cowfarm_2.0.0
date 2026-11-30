@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "buildCommand": "cd frontend && npm install && npm run build",
-  "outputDirectory": "frontend/dist",
+  "buildCommand": "cd COWAFRM_2.0/frontend && npm install && npm run build",
+  "outputDirectory": "COWAFRM_2.0/frontend/dist",
   "framework": "vite",
   "rewrites": [
     {
